@@ -1,0 +1,1 @@
+# This file marks the types directory as a Python package. It may define custom types or data structures used throughout the project.
